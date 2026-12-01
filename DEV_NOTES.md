@@ -155,3 +155,6 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-11-25
 - Cross-checked behaviour against spec
 - Verified API endpoint response schema
+
+## 2026-12-02
+- Cleaned up old debug logs
