@@ -158,3 +158,8 @@ Personal development log — notes, findings, and ongoing work.
 
 ## 2026-12-02
 - Cleaned up old debug logs
+
+## 2026-12-09
+- Reorganised test fixtures
+- Pinned dependency versions for reproducibility
+- Drafted initial implementation plan for v2
