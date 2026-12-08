@@ -163,3 +163,6 @@ Personal development log — notes, findings, and ongoing work.
 - Reorganised test fixtures
 - Pinned dependency versions for reproducibility
 - Drafted initial implementation plan for v2
+
+## 2026-12-09
+- Updated .gitignore to exclude build artifacts
