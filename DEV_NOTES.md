@@ -166,3 +166,7 @@ Personal development log — notes, findings, and ongoing work.
 
 ## 2026-12-09
 - Updated .gitignore to exclude build artifacts
+
+## 2026-12-30
+- Ran linter, applied auto-fixes
+- Wrote notes on upcoming feature design
